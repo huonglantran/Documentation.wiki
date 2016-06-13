@@ -1,8 +1,13 @@
-#Calorimeter reconstruction 
-## Overview
+##Calorimeter reconstruction 
 
-## Calorimeter digitisation
+### Overview
+This document try to address the important parameters and settings which give important impact on the jet energy resolution. 
 
-## MarlinPandora
+### Calorimeter digitisation
 
-## Pandora PFO analysis
+
+### MarlinPandora
+
+### Pandora PFO analysis
+
+### Calibration package
