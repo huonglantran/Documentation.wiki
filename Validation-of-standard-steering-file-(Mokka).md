@@ -1,4 +1,4 @@
-Here explained the validation of standard steering file for Mokka simulation
+Here are presented the results obtained with Mokka simulation and standard ILD config.
 
 The following numbers are produced with HEAD version of ILCsoft and Software compensation turned on.
 
