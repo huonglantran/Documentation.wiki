@@ -6,8 +6,8 @@ The reconstruction is run with Background overlay turned off. Standard steering 
 In calorimeter digitisation processor (ILDCaloDigi), all the calorimeter hits (ECAL, HCAL) will be digitised first and then corrected for the absorber. At the end of this step, the collections of calorimeter hits will be written out and to be used as input for MarlinPandora.
 
 This section explains the following steps:
-..* Digitisation: Mimics the electronic readout of hit energy deposition. A realistic option of digitisation can be done by turning on this option in the processor.
-..* Absorber correction: Correction according to the sampling fraction and sampling frequency.
+* Digitisation: Mimics the electronic readout of hit energy deposition. A realistic option of digitisation can be done by turning on this option in the processor.
+* Absorber correction: Correction according to the sampling fraction and sampling frequency.
 
 #### Digitisation
 
