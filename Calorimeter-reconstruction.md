@@ -3,9 +3,16 @@ This document try to address the important parameters and settings which give im
 The reconstruction is run with Background overlay turned off. Standard steering file from ILDConfig and HEAD installation of ILCsoft (HEAD-2016-05-20). 
 
 ### Calorimeter digitisation
-In calorimeter digitisation processor (ILDCaloDigi) where all the calorimeter hits are digitised, the important parameters have to be set properly. 
+In calorimeter digitisation processor (ILDCaloDigi), all the calorimeter hits (ECAL, HCAL) will be digitised first and then corrected for the absorber. At the end of this step, the collections of calorimeter hits will be written out and to be used as input for MarlinPandora.
 
-#### Calibration coefficients
+This section explains the following steps:
+..* Digitisation: Mimics the electronic readout of hit energy deposition. A realistic option of digitisation can be done by turning on this option in the processor.
+..* Absorber correction: Correction according to the sampling fraction and sampling frequency.
+
+#### Digitisation
+
+#### Absorber correction
+
 These coefficients are used to correct for the absorber material as the energy deposit there can not be detected. 
 
 For ECAL, the two coefficients correspond to two different absorber thicknesses. 
