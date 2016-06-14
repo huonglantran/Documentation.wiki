@@ -1,6 +1,8 @@
 Here are presented the results obtained with **Mokka simulation** and **standard ILD config**.
 
-The following numbers are produced with *HEAD version of ILCsoft* and *software compensation* turned on.
+The following numbers are produced with:
+* *HEAD version of ILCsoft* 
+* *software compensation* turned on.
 
 | Configuration | 91 GeV | 200 GeV | 360 GeV | 500 GeV | Comments |
 | --- | --- | --- | --- | --- | --- |
