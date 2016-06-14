@@ -2,22 +2,29 @@
 1. [Overview](#overview)
 2. [Calorimeter digitisation](#calorimeter_digitisation)
     1. [Digitisation](#digitisation)
+       * [Timing](#timing)
+       * [Threshold](#threshold)
+       * [Saturation](#saturation)
+    1. [Absorber correction](#absorber_correction)
 
 <a name="overview"></a>
 ### Overview 
 This document try to address the important parameters and settings which give important impact on the jet energy resolution. 
 The reconstruction is run with *Background overlay turned off*. Standard steering file from *ILDConfig* and *HEAD installation of ILCsoft (HEAD-2016-05-20)*. 
 
-### Calorimeter digitisation <a name="calorimeter_digitisation"></a>
+<a name="calorimeter_digitisation"></a>
+### Calorimeter digitisation 
 In calorimeter digitisation processor (ILDCaloDigi), all the calorimeter hits (ECAL, HCAL) will be digitised first and then corrected for the absorber. At the end of this step, the collections of calorimeter hits will be written out and to be used as input for MarlinPandora.
 
 This section explains the following steps:
 * **Digitisation**: Mimics the electronic readout of hit energy deposition. A **_realistic option_** of digitisation can be done by turning on this option in the processor.
 * **Absorber correction**: Correction according to the sampling fraction and sampling frequency.
 
-#### Digitisation <a name="digitisation"></a>
+<a name="digitisation"></a>
+#### Digitisation 
 As mentioned, this part mimic the electronic readout of hit energy deposition, the main effects are: record time window, threshold and saturation. 
 
+<a name="timing"></a>
 ##### Timing
 The record time window which is realistic for ILC detector is 100 *ns*. 
 ```html
@@ -35,6 +42,7 @@ One needs to correct for the time of propagation so these flags should be turned
   <parameter name="HCALCorrectTimesForPropagation" type="int">1</parameter>
 ```
 
+<a name="threshold"></a>
 ##### Threshold
 
 Threshold of ECAL is not considered here so it is set with very low value:
@@ -50,6 +58,7 @@ For HCAL, a cut of half a MIP (Minimum Ionising Particle) is set:
 ```
 The threshold can also be set in GeV. The parameter ```"HCALThresholdUnit"``` then need to be put accordingly. 
 
+<a name="saturation"></a>
 ##### Saturation
 
 ```html 
@@ -68,6 +77,7 @@ The threshold can also be set in GeV. The parameter ```"HCALThresholdUnit"``` th
   <parameter name="HCAL_miscalibration_correl" type="float">0</parameter>
 ```
 
+<a name="absorber_correction"></a>
 #### Absorber correction
 
 These coefficients are used to correct for the absorber material as the energy deposit there can not be detected. 
