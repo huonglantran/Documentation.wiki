@@ -27,7 +27,7 @@ As mentioned, this part mimic the electronic readout of hit energy deposition, t
 <a name="timing"></a>
 ##### Timing
 The record time window which is realistic for ILC detector is 100 *ns*. 
-```html
+```xml
   <parameter name="UseEcalTiming" type="int">1</parameter>
   <parameter name="UseHcalTiming" type="int">1</parameter>
   <parameter name="ECALBarrelTimeWindowMax" type="float"> 100.0 </parameter>
@@ -46,13 +46,13 @@ One needs to correct for the time of propagation so these flags should be turned
 ##### Threshold
 
 Threshold of ECAL is not considered here so it is set with very low value:
-```html 
+```xml 
   <!--Threshold for ECAL Hits in GeV-->
   <parameter name="ECALThreshold" type="float">5e-05 </parameter>
 ```
 
 For HCAL, a cut of half a MIP (Minimum Ionising Particle) is set:
-```html
+```xml
   <parameter name="HCALThreshold" type="float">0.5 </parameter>
   <parameter name="HCALThresholdUnit" type="string">MIP</parameter>
 ```
@@ -61,7 +61,7 @@ The threshold can also be set in GeV. The parameter ```"HCALThresholdUnit"``` th
 <a name="saturation"></a>
 ##### Saturation
 
-```html 
+```xml 
   <!-- Realistic HCal -->
   <parameter name="HCAL_apply_realistic_digi" type="int">1</parameter>
   <parameter name="HCALThresholdUnit" type="string">MIP</parameter>
@@ -83,13 +83,13 @@ The threshold can also be set in GeV. The parameter ```"HCALThresholdUnit"``` th
 These coefficients are used to correct for the absorber material as the energy deposit there can not be detected. 
 
 For ECAL, the two coefficients correspond to two different absorber thicknesses. 
-```html
+```xml
   <!--Calibration coefficients for ECAL-->
   <parameter name="CalibrECAL" type="FloatVec">42.9631192209 85.9262384418</parameter>
 ```
 
 For HCAL, the coefficients are separated for barrel, endcap and ring (HCALOther) parts. 
-```html
+```xml
   <!--Calibration coefficients for HCAL barrel, endcap, other-->
   <parameter name="CalibrHCALBarrel" type="FloatVec">49.3344654494</parameter>
   <parameter name="CalibrHCALEndcap" type="FloatVec">55.3271575116</parameter>
