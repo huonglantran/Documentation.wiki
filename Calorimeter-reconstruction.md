@@ -1,5 +1,3 @@
-##Calorimeter reconstruction 
-
 ### Overview
 This document try to address the important parameters and settings which give important impact on the jet energy resolution. 
 
