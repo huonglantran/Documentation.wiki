@@ -5,7 +5,7 @@
        * [Timing](#timing)
        * [Threshold](#threshold)
        * [Saturation](#saturation)
-    1. [Absorber correction](#absorber_correction)
+    2. [Absorber correction](#absorber_correction)
 3. [Marlin Pandora](#marlin_pandora)
 4. [Pandora PFO analysis](#pfo_analysis)
 5. [Calibration package](#calibration)
