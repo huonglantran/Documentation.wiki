@@ -1,6 +1,6 @@
 ### Overview
 This document try to address the important parameters and settings which give important impact on the jet energy resolution. 
-The reconstruction is run with **_Background overlay turned off_**. Standard steering file from **_ILDConfig_** and *HEAD installation of ILCsoft (HEAD-2016-05-20)*. 
+The reconstruction is run with *Background overlay turned off*. Standard steering file from *ILDConfig* and *HEAD installation of ILCsoft (HEAD-2016-05-20)*. 
 
 ### Calorimeter digitisation
 In calorimeter digitisation processor (ILDCaloDigi), all the calorimeter hits (ECAL, HCAL) will be digitised first and then corrected for the absorber. At the end of this step, the collections of calorimeter hits will be written out and to be used as input for MarlinPandora.
@@ -31,7 +31,7 @@ For HCAL, the coefficients are separated for barrel, endcap and ring (HCALOther)
 
 **_Remarks:_**
 These coefficients should reflect the detector material simulation. The above cited numbers are more or less standard and should be a good reference to start with. 
-For example, using wrong absorber material (less dense) in HCAL-Barrel will lead to a smaller ``` "CalibrHCALBarrel" ``` value.
+For example, using wrong absorber material (less dense) in HCAL-Barrel will lead to a smaller ```"CalibrHCALBarrel"``` value.
 
 ### MarlinPandora
 
