@@ -5,6 +5,7 @@ The reconstruction is run with Background overlay turned off. Standard steering 
 ### Calorimeter digitisation
 In calorimeter digitisation processor (ILDCaloDigi) where all the calorimeter hits are digitised, the important parameters have to be set properly. 
 
+```html
 #### Calibration coefficients
 These coefficients are for absorber corrections. 
   <!--Calibration coefficients for ECAL-->
@@ -15,14 +16,7 @@ These coefficients are for absorber corrections.
   <parameter name="CalibrHCALEndcap" type="FloatVec">CALIBRHCALENDCAP</parameter>
   <!--Calibration coefficients for HCAL plug-->
   <parameter name="CalibrHCALOther" type="FloatVec">CALIBRHCALOTHER</parameter>
-
-<dl>
-  <dt>Definition list</dt>
-  <dd>Is something people use sometimes.</dd>
-
-  <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
-</dl>
+```
 
 ### MarlinPandora
 
