@@ -11,6 +11,8 @@ This section explains the following steps:
 
 #### Digitisation
 As mentioned, this part mimic the electronic readout of hit energy deposition, the main effects are: record time window, threshold and saturation. 
+
+##### Timing
 The record time window which is realistic for ILC detector is 100 *ns*. 
 ```html
   <parameter name="UseEcalTiming" type="int">1</parameter>
@@ -26,6 +28,22 @@ One needs to correct for the time of propagation so these flags should be turned
   <parameter name="ECALCorrectTimesForPropagation" type="int">1</parameter>
   <parameter name="HCALCorrectTimesForPropagation" type="int">1</parameter>
 ```
+
+##### Threshold
+
+Threshold of ECAL is not considered here so it is set with very low value:
+```html 
+  <!--Threshold for ECAL Hits in GeV-->
+  <parameter name="ECALThreshold" type="float">5e-05 </parameter>
+```
+
+For HCAL, a cut of half a MIP (Minimum Ionising Particle) is set:
+```html
+  <parameter name="HCALThreshold" type="float">0.5 </parameter>
+  <parameter name="HCALThresholdUnit" type="string">MIP</parameter>
+```
+
+##### Saturation
 
 #### Absorber correction
 
