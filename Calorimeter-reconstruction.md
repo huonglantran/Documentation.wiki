@@ -42,6 +42,7 @@ For HCAL, a cut of half a MIP (Minimum Ionising Particle) is set:
   <parameter name="HCALThreshold" type="float">0.5 </parameter>
   <parameter name="HCALThresholdUnit" type="string">MIP</parameter>
 ```
+The threshold can also be set in GeV. The parameter ```"HCALThresholdUnit"``` then need to be put accordingly. 
 
 ##### Saturation
 
