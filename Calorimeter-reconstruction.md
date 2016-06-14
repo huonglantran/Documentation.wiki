@@ -10,6 +10,22 @@ This section explains the following steps:
 * **Absorber correction**: Correction according to the sampling fraction and sampling frequency.
 
 #### Digitisation
+As mentioned, this part mimic the electronic readout of hit energy deposition, the main effects are: record time window, threshold and saturation. 
+The record time window which is realistic for ILC detector is 100 *ns*. 
+```html
+  <parameter name="UseEcalTiming" type="int">1</parameter>
+  <parameter name="UseHcalTiming" type="int">1</parameter>
+  <parameter name="ECALBarrelTimeWindowMax" type="float"> 100.0 </parameter>
+  <parameter name="HCALBarrelTimeWindowMax" type="float"> 100.0 </parameter>
+  <parameter name="ECALIEndcapTimeWindowMax" type="float"> 100.0 </parameter>
+  <parameter name="HCALEndcapTimeWindowMax" type="float"> 100.0 </parameter>
+```
+
+One needs to correct for the time of propagation so these flags should be turned on properly. 
+```htm
+  <parameter name="ECALCorrectTimesForPropagation" type="int">1</parameter>
+  <parameter name="HCALCorrectTimesForPropagation" type="int">1</parameter>
+```
 
 #### Absorber correction
 
