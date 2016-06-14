@@ -5,18 +5,25 @@ The reconstruction is run with Background overlay turned off. Standard steering 
 ### Calorimeter digitisation
 In calorimeter digitisation processor (ILDCaloDigi) where all the calorimeter hits are digitised, the important parameters have to be set properly. 
 
-```html
 #### Calibration coefficients
-These coefficients are for absorber corrections. 
+These coefficients are used to correct for the absorber material as the energy deposit there can not be detected. 
+
+For ECAL, the two coefficients correspond to two different absorber thicknesses. 
+```html
   <!--Calibration coefficients for ECAL-->
-  <parameter name="CalibrECAL" type="FloatVec">CALIBRECAL1 CALIBRECAL2 </parameter>
-  <!--Calibration coefficients for HCAL barrel-->
-  <parameter name="CalibrHCALBarrel" type="FloatVec">CALIBRHCALBARREL</parameter>
-  <!--Calibration coefficients for HCAL endcap -->
-  <parameter name="CalibrHCALEndcap" type="FloatVec">CALIBRHCALENDCAP</parameter>
-  <!--Calibration coefficients for HCAL plug-->
-  <parameter name="CalibrHCALOther" type="FloatVec">CALIBRHCALOTHER</parameter>
+  <parameter name="CalibrECAL" type="FloatVec">42.9631192209 85.9262384418</parameter>
 ```
+
+For HCAL, the coefficients are separated for barrel, endcap and ring (HCALOther) parts. 
+```html
+  <!--Calibration coefficients for HCAL barrel, endcap, other-->
+  <parameter name="CalibrHCALBarrel" type="FloatVec">49.3344654494</parameter>
+  <parameter name="CalibrHCALEndcap" type="FloatVec">55.3271575116</parameter>
+  <parameter name="CalibrHCALOther" type="FloatVec">31.1454028868</parameter>
+```
+
+These coefficients should reflect the detector material simulation. The above cited numbers are more or less standard and should be a good reference to start with. 
+
 
 ### MarlinPandora
 
