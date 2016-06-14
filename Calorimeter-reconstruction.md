@@ -1,6 +1,6 @@
 ### Overview
 This document try to address the important parameters and settings which give important impact on the jet energy resolution. 
-The reconstruction is run with Background overlay turned off. Standard steering file from ILDConfig and HEAD installation of ILCsoft (HEAD-2016-05-20). 
+The reconstruction is run with **_Background overlay turned off_**. Standard steering file from **_ILDConfig_** and *HEAD installation of ILCsoft (HEAD-2016-05-20)*. 
 
 ### Calorimeter digitisation
 In calorimeter digitisation processor (ILDCaloDigi), all the calorimeter hits (ECAL, HCAL) will be digitised first and then corrected for the absorber. At the end of this step, the collections of calorimeter hits will be written out and to be used as input for MarlinPandora.
