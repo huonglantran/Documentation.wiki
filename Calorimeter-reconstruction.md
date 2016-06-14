@@ -46,6 +46,22 @@ The threshold can also be set in GeV. The parameter ```"HCALThresholdUnit"``` th
 
 ##### Saturation
 
+```html 
+  <!-- Realistic HCal -->
+  <parameter name="HCAL_apply_realistic_digi" type="int">1</parameter>
+  <parameter name="HCALThresholdUnit" type="string">MIP</parameter>
+  <parameter name="CalibHCALMIP" type="float">0.0004925</parameter>
+  <parameter name="HCAL_maxDynamicRange_MIP" type="float">99999999</parameter>
+  <parameter name="HCAL_elec_noise_mips" type="float">0.06</parameter>
+  <parameter name="HCAL_deadCellRate" type="float">0</parameter>
+  <parameter name="HCAL_PPD_N_Pixels" type="int">2000</parameter>
+  <parameter name="HCAL_PPD_PE_per_MIP" type="float">15</parameter>
+  <parameter name="HCAL_pixel_spread" type="float">0.05</parameter>
+  <parameter name="HCAL_PPD_N_Pixels_uncertainty" type="float">0</parameter>
+  <parameter name="HCAL_miscalibration_uncorrel" type="float">0</parameter>
+  <parameter name="HCAL_miscalibration_correl" type="float">0</parameter>
+```
+
 #### Absorber correction
 
 These coefficients are used to correct for the absorber material as the energy deposit there can not be detected. 
