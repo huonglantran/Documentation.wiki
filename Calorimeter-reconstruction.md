@@ -31,7 +31,7 @@ For HCAL, the coefficients are separated for barrel, endcap and ring (HCALOther)
 
 **_Remarks:_**
 These coefficients should reflect the detector material simulation. The above cited numbers are more or less standard and should be a good reference to start with. 
-For example, using wrong absorber material (less dense) in HCAL-Barrel will lead to a smaller ```html "CalibrHCALBarrel" ``` value.
+For example, using wrong absorber material (less dense) in HCAL-Barrel will lead to a smaller ``` "CalibrHCALBarrel" ``` value.
 
 ### MarlinPandora
 
